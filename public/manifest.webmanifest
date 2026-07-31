@@ -1,0 +1,19 @@
+{
+  "name": "Конструктор тренировок",
+  "short_name": "Тренировки",
+  "description": "Персональный конструктор тренировок.",
+  "lang": "ru",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f8faf7",
+  "theme_color": "#1f7968",
+  "icons": [
+    {
+      "src": "./app-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
