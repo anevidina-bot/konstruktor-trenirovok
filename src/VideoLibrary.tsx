@@ -1,16 +1,17 @@
 import { useState } from 'react'
 import './video-library.css'
 
-type Category = 'разминка / растяжка'|'верх тела'|'низ тела'|'full body'|'HIIT'
+type Category = 'разминка / растяжка'|'верх тела'|'низ тела'|'full body'|'HIIT'|'кор'
 type VideoWorkout = { id:string; title:string; duration:string; focus:string; equipment:string; description:string; categories:Category[] }
-const filters:('все'|Category)[]=['все','разминка / растяжка','верх тела','низ тела','full body','HIIT']
+const filters:('все'|Category)[]=['все','разминка / растяжка','верх тела','низ тела','full body','HIIT','кор']
 
 const videos:VideoWorkout[]=[
-  {id:'JOoIsy8SX4c',title:'EPIC: разминка на всё тело',duration:'5 мин',focus:'разминка',equipment:'без оборудования',description:'Мягко подготовить всё тело к основной тренировке.',categories:['разминка / растяжка','full body']},
-  {id:'lACx4q8WJCw',title:'Lively HIIT: всё тело',duration:'30 мин',focus:'кардио · всё тело',equipment:'коврик',description:'Интенсивная тренировка без оборудования.',categories:['full body','HIIT']},
+  {id:'JOoIsy8SX4c',title:'EPIC: разминка на всё тело',duration:'5 мин',focus:'разминка',equipment:'без оборудования',description:'Мягко подготовить всё тело к основной тренировке.',categories:['разминка / растяжка']},
+  {id:'KAEALlzcMcQ',title:'Full body: тренировка на всё тело',duration:'до 40 мин',focus:'full body',equipment:'смотрите описание к видео',description:'Полноценная тренировка на всё тело из подборки канала.',categories:['full body']},
+  {id:'lACx4q8WJCw',title:'Lively HIIT: всё тело',duration:'30 мин',focus:'HIIT',equipment:'коврик',description:'Интенсивная тренировка без оборудования.',categories:['HIIT']},
   {id:'tczVC2rRO7U',title:'IRON: верх тела',duration:'30 мин',focus:'верх тела',equipment:'гантели · коврик',description:'Плечи, спина и грудь в силовом формате.',categories:['верх тела']},
   {id:'CFF4vI0oGPg',title:'IRON: ягодицы и задняя поверхность бедра',duration:'30 мин',focus:'низ тела',equipment:'гантели · коврик',description:'Силовая тренировка для ягодиц и бёдер.',categories:['низ тела']},
-  {id:'3oeimlA6s68',title:'Пресс без оборудования',duration:'20 мин',focus:'пресс · кор',equipment:'коврик',description:'Тренировка кора без повторов и дополнительного инвентаря.',categories:['full body']},
+  {id:'3oeimlA6s68',title:'Пресс без оборудования',duration:'20 мин',focus:'пресс · кор',equipment:'коврик',description:'Тренировка кора без повторов и дополнительного инвентаря.',categories:['кор']},
   {id:'y87vSUoIMGU',title:'UNWIND: растяжка всего тела',duration:'20 мин',focus:'заминка · мобильность',equipment:'коврик',description:'Спокойная растяжка после нагрузки или в день восстановления.',categories:['разминка / растяжка']}
 ]
 
